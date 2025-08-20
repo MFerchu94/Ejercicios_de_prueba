@@ -1,0 +1,6 @@
+n = insert(int)
+def factorial(n):
+if n == 0 or n == 1:
+print ("Caso base")
+else:
+print (factorial)
